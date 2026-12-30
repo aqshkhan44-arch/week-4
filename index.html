@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio website of Md Nishar, a web development student.">
+  <title>Md Nishar | Portfolio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#home">Md Nishar</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Hi, I am Md Nishar</h1>
+      <p>I am learning web development and building websites with HTML, CSS and JavaScript.</p>
+      <a class="btn" href="#projects">See my work</a>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a student who enjoys turning ideas into simple, clean web pages. This website is my Week 4 project.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills I Am Learning</h2>
+      <ul class="cards">
+        <li><h3>HTML</h3><p>Page structure and semantic tags.</p></li>
+        <li><h3>CSS</h3><p>Layouts, colours and responsive design.</p></li>
+        <li><h3>JavaScript</h3><p>Buttons, menus and form checks.</p></li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul class="cards">
+        <li><h3>Portfolio Website</h3><p>This responsive site, published with GitHub Pages.</p></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button class="btn" type="submit">Check message</button>
+        <p id="status" role="status"></p>
+      </form>
+      <p class="note">Demo form: it checks your input but does not send it.</p>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> Md Nishar</footer>
+  <script src="script.js"></script>
+</body>
+</html>
